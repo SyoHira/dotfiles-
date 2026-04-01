@@ -1,0 +1,10 @@
+[user]
+	name = SyoHira
+	email = hiruandon.sou@gmail.com
+[core]
+	editor = code --wait
+	pager = less -F -X
+[init]
+	defaultBranch = main
+[credential]
+	helper = osxkeychain
